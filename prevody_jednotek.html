@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Převody jednotek</title>
+    <link rel="icon" href="kalkilacka.jpeg">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+<nav>
+    <a href="hlavni_str.html">Kalkulačka</a>
+    <a href="prevody_jednotek.html">Převody jednotek</a>
+    <a href="historie.html">Historie</a>
+    <a href="o_kalkulacka.html">O projektu</a>
+</nav>
+<h1>Převod jednotek</h1>
+<div class="converter">
+    <input type="number" id="value" placeholder="Zadej hodnotu">
+
+    <select id="fromUnit">
+        <option value="cm">cm</option>
+        <option value="m">m</option>
+        <option value="km">km</option>
+        <option value="palec(inch)">palec(inch)</option>
+        <option value="stopa(foot)">stopa(foot)</option>
+        <option value="jard(yard)">jard(yard)</option>
+        <option value="mile(mile)">míle(mile)</option>
+    </select>
+
+    <select id="toUnit">
+        <option value="cm">cm</option>
+        <option value="m">m</option>
+        <option value="km">km</option>
+        <option value="palec(inch)">palec(inch)</option>
+        <option value="stopa(foot)">stopa(foot)</option>
+        <option value="jard(yard)">jard(yard)</option>
+        <option value="míle(mile)">míle(mile)</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="convertUnits()">Převést</button>
+
+    <p id="convertResult">Výsledek:</p>
+    <button onclick="clearConverter()">Vymazat převod</button>
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulačka</title>
+    <link rel="icon" href="kalkilacka.jpeg">
+    <link rel="stylesheet" href="css.css">
+    <link>
+</head>
+<body>
+<nav>
+    <a href="hlavni_str.html">Kalkulačka</a>
+    <a href="prevody_jednotek.html">Převody jednotek</a>
+    <a href="historie.html">Historie</a>
+    <a href="o_kalkulacka.html">O projektu</a>
+</nav>
+
+<h1>Kalkulačka</h1>
+
+<div class="calculator">
+    <input type="number" id="num1" placeholder="Číslo 1">
+    <input type="number" id="num2" placeholder="Číslo 2">
+
+    <div class="buttons">
+        <button onclick="calculate('+')">+</button>
+        <button onclick="calculate('-')">-</button>
+        <button onclick="calculate('*')">*</button>
+        <button onclick="calculate('/')">/</button>
+        <button onclick="sqrt()">√</button>
+        <button onclick="power()">x²</button>
+    </div>
+
+    <p id="result">Výsledek: </p>
+    <button onclick="clearInputs()">Vymazat</button>
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>

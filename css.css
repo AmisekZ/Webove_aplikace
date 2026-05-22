@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #ffffff;
+    transition: 0.3s;
+}
+h1{
+    background: lightgoldenrodyellow;
+}
+.dark {
+    background: #1e1e1e;
+    color: black;
+}
+
+nav {
+    background: #333;
+    padding: 10px;
+}
+
+nav a {
+    color: lightgoldenrodyellow;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.calculator {
+    margin-top: 30px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    width: 120px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    background: #333;
+    color: white;
+}
+
+button:hover {
+    background: #555;
+}
